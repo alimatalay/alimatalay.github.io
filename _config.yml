@@ -4,17 +4,8 @@ tag_text: Biscuit
 description: A simple, responsive Jekyll theme for personal websites and blogs.
 lang: en
 # For a user site or custom domain, set baseurl to "".
-baseurl: "/biscuit"
-url: "https://sblisesivdin.github.io"
-
-# Remove this list, or use navigation: [], for the original single-page layout.
-navigation:
-  - title: Home
-    url: /
-  - title: Blog
-    url: /blog/
-  - title: GitHub
-    url: https://github.com/sblisesivdin/biscuit
+baseurl: ""
+url: "https://alimatalay.github.io"
 
 blog:
   recent_posts: 3
